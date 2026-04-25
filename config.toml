@@ -1,0 +1,22 @@
+model = "gpt-5.5"
+model_reasoning_effort = "medium"
+[plugins."github@openai-curated"]
+enabled = true
+
+[projects."/Users/mguner/Projects/Personal/Side/Urun_Takip"]
+trust_level = "trusted"
+
+[projects."/Users/mguner/Projects/Levent/levent-app"]
+trust_level = "trusted"
+
+[projects."/Users/mguner/Projects/Danieli/release-manager-plugin"]
+trust_level = "trusted"
+
+[projects."/Users/mguner/Projects/Danieli/cross-team-sprint-plugin"]
+trust_level = "trusted"
+
+[projects."/Users/mguner/.codex/services/release-manager"]
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4

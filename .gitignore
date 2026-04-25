@@ -1,0 +1,60 @@
+# =========================
+# 🔐 Secrets (NEVER COMMIT)
+# =========================
+auth.json
+installation_id
+
+# =========================
+# ⚙️ Runtime / State (volatile)
+# =========================
+state_*.sqlite*
+logs*.sqlite*
+*.sqlite-shm
+*.sqlite-wal
+
+# =========================
+# 🧠 History / Sessions
+# =========================
+history.jsonl
+session_index.jsonl
+sessions/
+shell_snapshots/
+
+# =========================
+# 📦 Cache / Temp
+# =========================
+cache/
+tmp/
+.tmp/
+models_cache.json
+
+# =========================
+# 🪵 Logs
+# =========================
+log/
+
+# =========================
+# 🧬 System / Generated Skills
+# =========================
+skills/
+
+# (if you ever add your own skills later, uncomment below)
+# !skills/custom/
+
+# =========================
+# 🔌 Plugins (runtime-managed)
+# =========================
+plugins/
+
+# =========================
+# 🧾 Misc system noise
+# =========================
+.personality_migration
+version.json
+
+# =========================
+# ✅ What you DO want (implicitly tracked)
+# =========================
+# AGENTS.md
+# config.toml
+# services/**/AGENTS.md
